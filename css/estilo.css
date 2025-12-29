@@ -1,0 +1,206 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    
+    background: url('../Imagens/fundo.jpg');
+    
+    background-size: cover;
+    background-position: center center;
+    
+        padding: 20px;
+    
+    min-height: 100vh;
+    
+    background-attachment: fixed;
+}
+
+
+.header {
+    
+    text-align: center;
+    
+    color: white;
+    
+    margin-bottom: 50px;
+    
+    padding: 30px;
+    
+    background-color: rgba(0, 0, 0, 0.6);
+    
+    border-radius: 15px;
+    
+}
+
+.header h1 {
+    
+    font-size: 40px;
+    
+    margin-bottom: 10px;
+    
+    color: #ffffff;
+    
+}
+
+.header p {
+    
+    font-size: 18px;
+    
+    color: #cccccc;
+    
+}
+
+
+.semaforo-box {
+    
+    background-color: rgba(50, 50, 50, 0.8);
+    
+    width: 250px;
+    
+    margin: 0 auto 50px auto;
+    
+    padding: 30px 20px;
+    
+    border-radius: 20px;
+    
+    text-align: center;
+    
+        box-shadow: 0px 10px 25px black;
+    
+    border: 3px solid #666666;
+    
+}
+
+.semaforo {
+    
+    width: 140px;
+    
+    height: 320px;
+    
+    background-color: #222222;
+    
+    border-radius: 15px;
+    
+    margin: 0 auto 20px auto;
+    
+    padding-top: 25px;
+    
+}
+
+.luz {
+    
+    width: 80px;
+    height: 80px;
+    
+    margin: 15px auto;
+    
+    border-radius: 50%;
+    
+    background-color: #111111;
+    
+}
+
+.base {
+    
+    width: 50px;
+    
+    height: 80px;
+    
+    background-color: #333;
+    
+    margin: 0 auto;
+    
+}
+
+.estado {
+    
+    font-size: 22px;
+    
+    font-weight: bold;
+    
+    margin-top: 20px;
+    
+    color: white;
+    
+    padding: 10px;
+    
+    background-color: rgba(0, 0, 0, 0.5);
+    
+    border-radius: 8px;
+    
+}
+
+
+
+
+.botoes {
+    
+    text-align: center;
+    
+    margin-top: 40px;
+    
+}
+
+.btn-lg {
+    
+    padding: 15px 25px;
+    
+    margin: 10px;
+    
+    font-size: 18px;
+    
+    border-radius: 8px;
+    
+    min-width: 200px;
+    
+}
+
+.btn-danger {
+    
+    background-color: #dc3545;
+    
+    border-color: #dc3545;
+    
+}
+
+.btn-warning {
+    
+    background-color: #ffc107;
+    
+    border-color: #ffc107;
+    
+        color: black;
+    
+}
+
+.btn-success {
+    
+    background-color: #28a745;
+    
+    border-color: #28a745;
+    
+}
+
+
+
+#luzVermelha.acesa {
+    
+    background-color: red;
+    
+        box-shadow: 0 0 30px red;
+    
+}
+
+#luzAmarela.acesa {
+    
+    background-color: yellow;
+    
+    box-shadow: 0 0 30px yellow;
+    
+}
+
+#luzVerde.acesa {
+    
+    background-color: green;
+    
+        box-shadow: 0 0 30px green;
+    
+}
